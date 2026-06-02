@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Retro Sport</title>
+<link rel="icon" type="image/png" href="img/Retrosport.png">
+<link rel="stylesheet" href="css/estilos2.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<img src="img/Retrosport.png" alt="">
+<h1>RETRO SPORT</h1>
+</div>
+
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#destacados">Destacados</a></li>
+<li><a href="#catalogo">Catálogo</a></li>
+<li><a href="#historia">Historia</a></li>
+<li>
+<button class="btn-carrito" onclick="abrirCarrito()">
+🛒 Carrito
+<span id="cantidad-carrito">0</span>
+</button>
+</li>
+</ul>
+
+</nav>
+
+</header>
+
+<!-- BANNER -->
+
+<section class="banner" id="inicio">
+
+<div class="banner-texto">
+
+<h2>
+Las mejores camisetas retro y actuales
+</h2>
+
+<p>
+Colección exclusiva para verdaderos amantes del fútbol.
+</p>
+
+<a href="#catalogo" class="btn-banner">
+Ver Catálogo
+</a>
+
+</div>
+
+</section>
+
+<!-- DESTACADOS -->
+
+<section class="destacados" id="destacados">
+
+<h2>Camisetas Destacadas</h2>
+
+<div class="productos">
+
+<div class="card">
+
+<img src="img/Camiseta de Brazil 70 .png">
+
+<h3>Brasil 70</h3>
+
+<p>S/120</p>
+
+<button onclick="agregarCarrito('Brasil 70',120)">
+Agregar al carrito
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="img/Camiseta de Maradona87.png">
+
+<h3>Maradona 87</h3>
+
+<p>S/130</p>
+
+<button onclick="agregarCarrito('Maradona 87',130)">
+Agregar al carrito
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="img/Camiseta del real madrid.png">
+
+<h3>Real Madrid</h3>
+
+<p>S/140</p>
+
+<button onclick="agregarCarrito('Real Madrid',140)">
+Agregar al carrito
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="img/Camiseta del PSG.png">
+
+<h3>PSG</h3>
+
+<p>S/145</p>
+
+<button onclick="agregarCarrito('PSG',145)">
+Agregar al carrito
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CATALOGO -->
+
+<section id="catalogo">
+
+<h2 class="titulo-catalogo">
+Catálogo Completo
+</h2>
+
+<h3 class="subtitulo">
+Colección Retro
+</h3>
+
+<div class="productos">
+
+<div class="card">
+<img src="img/Camiseta de Brazil 70 .png">
+<h3>Brasil 70</h3>
+<p>S/120</p>
+<button onclick="agregarCarrito('Brasil 70',120)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta de Maradona87.png">
+<h3>Maradona 87</h3>
+<p>S/130</p>
+<button onclick="agregarCarrito('Maradona 87',130)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta de Perú78.png">
+<h3>Perú 78</h3>
+<p>S/115</p>
+<button onclick="agregarCarrito('Perú 78',115)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta del AC milan 89.png">
+<h3>AC Milan 89</h3>
+<p>S/125</p>
+<button onclick="agregarCarrito('AC Milan 89',125)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/ARSENALRETRO.png ">
+<h3>Arsenal Retro</h3>
+<p>S/120</p>
+<button onclick="agregarCarrito('Arsenal Retro',120)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta del United 99 .png">
+<h3>United 99</h3>
+<p>S/135</p>
+<button onclick="agregarCarrito('United 99',135)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta Madrid 98.png">
+<h3>Madrid 98</h3>
+<p>S/120</p>
+<button onclick="agregarCarrito('Madrid 98',120)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/BARCARETRO.png">
+<h3>Barcelona Retro</h3>
+<p>S/130</p>
+<button onclick="agregarCarrito('Barcelona Retro',130)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/BAYERRETRO.png">
+<h3>Bayern Retro</h3>
+<p>S/125</p>
+<button onclick="agregarCarrito('Bayern Retro',125)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/MANCITYRETRO.png">
+<h3>City Retro</h3>
+<p>S/125</p>
+<button onclick="agregarCarrito('City Retro',125)">Agregar</button>
+</div>
+
+</div>
+
+<h3 class="subtitulo">
+Colección Actual
+</h3>
+
+<div class="productos">
+
+<div class="card">
+<img src="img/Camiseta del real madrid.png">
+<h3>Real Madrid</h3>
+<p>S/140</p>
+<button onclick="agregarCarrito('Real Madrid',140)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta del PSG.png">
+<h3>PSG</h3>
+<p>S/145</p>
+<button onclick="agregarCarrito('PSG',145)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta del Manchester city.png">
+<h3>Manchester City</h3>
+<p>S/140</p>
+<button onclick="agregarCarrito('Manchester City',140)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta del Arsenal.png">
+<h3>Arsenal</h3>
+<p>S/135</p>
+<button onclick="agregarCarrito('Arsenal',135)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta del Bayer Münich.png">
+<h3>Bayern Munich</h3>
+<p>S/140</p>
+<button onclick="agregarCarrito('Bayern Munich',140)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta del barcelona.png">
+<h3>Barcelona</h3>
+<p>S/140</p>
+<button onclick="agregarCarrito('Barcelona',140)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/Camiseta del United 99 .png">
+<h3>Manchester United</h3>
+<p>S/140</p>
+<button onclick="agregarCarrito('Manchester United',140)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/INTERMILAN.png">
+<h3>Inter Milan</h3>
+<p>S/145</p>
+<button onclick="agregarCarrito('Inter Milan',145)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/CAMISETALIVERPOOL.png">
+<h3>Liverpool</h3>
+<p>S/140</p>
+<button onclick="agregarCarrito('Liverpool',140)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/CHELSEAFC.png">
+<h3>Chelsea</h3>
+<p>S/140</p>
+<button onclick="agregarCarrito('Chelsea',140)">Agregar</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- HISTORIA -->
+
+<section id="historia" class="historia">
+
+<h2>Historia de Retro Sport</h2>
+
+<p>
+Retro Sport nació con la misión de preservar la historia del fútbol a través de camisetas icónicas que marcaron generaciones. Nuestro objetivo es ofrecer a los aficionados prendas retro y actuales de alta calidad para que puedan revivir los momentos más importantes de sus equipos favoritos.
+</p>
+
+</section>
+
+<!-- CARRITO -->
+
+<div id="carrito" class="carrito">
+
+<h2>Carrito de Compras</h2>
+
+<ul id="listaCarrito"></ul>
+
+<div class="totales">
+
+<p>Subtotal: <span id="subtotal">S/0</span></p>
+
+<p>Envío: <span>S/10</span></p>
+
+<h3>Total: <span id="total">S/0</span></h3>
+
+</div>
+
+<h3>Datos del Cliente</h3>
+
+<input type="text" id="nombre" placeholder="Nombre Completo">
+
+<input type="text" id="direccion" placeholder="Dirección">
+
+<input type="email" id="correo" placeholder="Correo Electrónico">
+
+<input type="tel" id="telefono" placeholder="Teléfono">
+
+<button onclick="generarPDF()">
+Proceder al Pago
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
